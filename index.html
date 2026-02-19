@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,244 +10,255 @@
 /* ================= GLOBAL ================= */
 
 *{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-  font-family: 'Segoe UI', Arial, sans-serif;
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', Arial, sans-serif;
 }
 
 body{
-  background:#f4f7fb;
-  color:#222;
-  line-height:1.6;
+background:#f4f7fb;
+color:#222;
+line-height:1.6;
 }
 
 .container{
-  width:90%;
-  max-width:1200px;
-  margin:auto;
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+section{
+padding:80px 0;
+}
+
+h1,h2,h3{
+margin-bottom:15px;
 }
 
 /* ================= HEADER ================= */
 
 header{
-  background:white;
-  padding:20px 0;
-  box-shadow:0 4px 15px rgba(0,0,0,0.05);
-  position:sticky;
-  top:0;
-  z-index:1000;
+background:white;
+padding:20px 0;
+box-shadow:0 4px 20px rgba(0,0,0,0.05);
+position:sticky;
+top:0;
+z-index:1000;
 }
 
 nav{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
 }
 
 .logo{
-  font-size:22px;
-  font-weight:bold;
-  color:#003366;
+font-size:22px;
+font-weight:bold;
+color:#003366;
 }
 
 nav ul{
-  list-style:none;
-  display:flex;
-  gap:20px;
+list-style:none;
+display:flex;
+gap:20px;
+flex-wrap:wrap;
 }
 
 nav a{
-  text-decoration:none;
-  color:#003366;
-  font-weight:500;
-  transition:0.3s;
+text-decoration:none;
+color:#003366;
+font-weight:500;
+transition:0.3s;
 }
 
 nav a:hover{
-  color:#00b894;
+color:#00b894;
 }
 
 /* ================= HERO ================= */
 
 .hero{
-  background:linear-gradient(135deg,#003366,#0077b6);
-  color:white;
-  text-align:center;
-  padding:100px 20px;
+background:linear-gradient(135deg,#003366,#0077b6);
+color:white;
+text-align:center;
+padding:120px 20px;
 }
 
 .hero h1{
-  font-size:40px;
-  margin-bottom:20px;
+font-size:38px;
 }
 
 .hero p{
-  max-width:700px;
-  margin:auto;
-  margin-bottom:30px;
+max-width:750px;
+margin:20px auto 30px;
 }
 
 .btn{
-  display:inline-block;
-  padding:12px 25px;
-  background:#00c896;
-  color:white;
-  border-radius:30px;
-  text-decoration:none;
-  transition:0.3s;
-  margin:5px;
-  cursor:pointer;
-  border:none;
+display:inline-block;
+padding:10px 20px;
+background:#00c896;
+color:white;
+border-radius:30px;
+text-decoration:none;
+transition:0.3s;
+border:none;
+cursor:pointer;
+margin:5px;
 }
 
 .btn:hover{
-  background:#009e74;
+background:#009e74;
 }
 
 /* ================= FILTERS ================= */
 
 .filters{
-  text-align:center;
-  margin-bottom:40px;
-}
-
-.filters button{
-  margin:5px;
+text-align:center;
+margin-bottom:40px;
 }
 
 /* ================= PRODUCTS ================= */
 
 .products-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-  gap:25px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
 }
 
 .card{
-  background:white;
-  border-radius:12px;
-  overflow:hidden;
-  box-shadow:0 8px 25px rgba(0,0,0,0.05);
-  transition:0.3s;
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 8px 25px rgba(0,0,0,0.05);
+transition:0.3s;
 }
 
 .card:hover{
-  transform:translateY(-8px);
+transform:translateY(-8px);
 }
 
 .card img{
-  width:100%;
-  height:200px;
-  object-fit:cover;
+width:100%;
+height:200px;
+object-fit:cover;
 }
 
 .card-content{
-  padding:20px;
+padding:20px;
 }
 
 .card-content h3{
-  margin-bottom:10px;
-  color:#003366;
+color:#003366;
+margin-bottom:8px;
 }
 
-/* ================= SECTIONS ================= */
-
-section{
-  padding:80px 0;
+.card-content p{
+font-size:14px;
+margin-bottom:12px;
 }
 
 /* ================= MODAL ================= */
 
 .modal{
-  display:none;
-  position:fixed;
-  top:0;
-  left:0;
-  width:100%;
-  height:100%;
-  background:rgba(0,0,0,0.6);
-  justify-content:center;
-  align-items:center;
-  padding:20px;
-  z-index:2000;
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+justify-content:center;
+align-items:center;
+padding:20px;
+z-index:2000;
 }
 
 .modal-content{
-  background:white;
-  max-width:600px;
-  width:100%;
-  padding:30px;
-  border-radius:10px;
-  position:relative;
+background:white;
+max-width:700px;
+width:100%;
+padding:30px;
+border-radius:12px;
+position:relative;
+max-height:90vh;
+overflow-y:auto;
 }
 
 .close{
-  position:absolute;
-  top:10px;
-  right:15px;
-  font-size:22px;
-  cursor:pointer;
+position:absolute;
+top:15px;
+right:20px;
+font-size:24px;
+cursor:pointer;
 }
 
 /* ================= COMPLIANCE ================= */
 
 .compliance{
-  background:#003366;
-  color:white;
-  text-align:center;
-  padding:60px 20px;
+background:#003366;
+color:white;
+text-align:center;
+padding:80px 20px;
 }
 
 /* ================= FOOTER ================= */
 
 footer{
-  background:#001f3f;
-  color:white;
-  padding:40px 20px;
+background:#001f3f;
+color:white;
+padding:60px 20px;
 }
 
 .footer-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-  gap:20px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
 }
 
-footer a{
-  color:#00c896;
-  text-decoration:none;
-}
-
-/* ================= FLOATING CONTACT ================= */
+/* ================= FLOATING ================= */
 
 .floating{
-  position:fixed;
-  bottom:20px;
-  right:20px;
-  display:flex;
-  flex-direction:column;
-  gap:10px;
-  z-index:999;
+position:fixed;
+bottom:25px;
+right:25px;
+z-index:999;
 }
 
-.floating a{
-  background:#00c896;
-  color:white;
-  padding:14px;
-  border-radius:50%;
-  text-align:center;
-  text-decoration:none;
-  font-size:18px;
-  box-shadow:0 5px 15px rgba(0,0,0,0.3);
-  transition:0.3s;
+.floating-main{
+background:#00c896;
+color:white;
+width:55px;
+height:55px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:22px;
+cursor:pointer;
+box-shadow:0 5px 20px rgba(0,0,0,0.3);
 }
 
-.floating a:hover{
-  background:#009e74;
+.floating-options{
+display:none;
+flex-direction:column;
+margin-bottom:10px;
+gap:10px;
+}
+
+.floating-options a{
+background:#003366;
+color:white;
+padding:12px;
+border-radius:50%;
+text-align:center;
+text-decoration:none;
 }
 
 @media(max-width:768px){
-  .hero h1{font-size:28px;}
+.hero h1{font-size:26px;}
 }
 
 </style>
@@ -256,152 +266,237 @@ footer a{
 <body>
 
 <header>
-  <div class="container">
-    <nav>
-      <div class="logo">Nori Trading</div>
-      <ul>
-        <li><a href="#products">Products</a></li>
-        <li><a href="#compliance">Compliance</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
+<div class="container">
+<nav>
+<div class="logo">Nori Trading</div>
+<ul>
+<li><a href="#products">Products</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#compliance">Compliance</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
 </header>
 
 <section class="hero">
-  <h1>Industrial & Household Chemical Solutions</h1>
-  <p>Professional-grade detergents and degreasers engineered for performance, compliance and scalable distribution.</p>
-  <a href="#products" class="btn">Explore Products</a>
+<h1>Industrial & Household Cleaning Solutions</h1>
+<p>Structured, compliant and scalable manufacturing of high-performance detergents and degreasers across South Africa.</p>
+<a href="#products" class="btn">Explore Products</a>
 </section>
 
 <section id="products" class="container">
 
-  <h2 style="text-align:center;margin-bottom:30px;">Our Product Range</h2>
+<h2 style="text-align:center;">Our Product Range</h2>
 
-  <div class="filters">
-    <button class="btn" onclick="filterProducts('all')">All</button>
-    <button class="btn" onclick="filterProducts('degreaser')">Degreasers</button>
-    <button class="btn" onclick="filterProducts('detergent')">Detergents</button>
-    <button class="btn" onclick="filterProducts('floor')">Floor Care</button>
-    <button class="btn" onclick="filterProducts('industrial')">Industrial</button>
-  </div>
+<div class="filters">
+<button class="btn" onclick="filterProducts('all')">All</button>
+<button class="btn" onclick="filterProducts('degreaser')">Degreasers</button>
+<button class="btn" onclick="filterProducts('detergent')">Detergents</button>
+<button class="btn" onclick="filterProducts('floor')">Floor Care</button>
+<button class="btn" onclick="filterProducts('industrial')">Industrial</button>
+</div>
 
-  <div class="products-grid">
+<div class="products-grid" id="productContainer"></div>
 
-    <!-- PRODUCTS -->
+</section>
 
-    <div class="card" data-category="degreaser industrial">
-      <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
-      <div class="card-content">
-        <h3>Heavy Duty Degreaser</h3>
-        <p>Industrial grease removal solution.</p>
-        <button class="btn" onclick="openModal('Heavy Duty Degreaser','A high-performance alkaline degreaser formulated for industrial kitchens, factories, workshops and mechanical environments. Effectively removes oil, grease, carbon deposits and stubborn residues. Suitable for bulk supply and contract cleaning companies.')">More Info</button>
-      </div>
-    </div>
+<section id="about" class="container">
+<h2 style="text-align:center;">About Nori Trading</h2>
 
-    <div class="card" data-category="detergent">
-      <img src="https://images.unsplash.com/photo-1583947581924-860bda6a26df">
-      <div class="card-content">
-        <h3>Dishwashing Liquid</h3>
-        <p>High foam, grease-cutting formula.</p>
-        <button class="btn" onclick="openModal('Dishwashing Liquid','Concentrated dishwashing detergent designed for residential and commercial use. Cuts through grease efficiently while remaining gentle on hands. Available in multiple fragrance options and bulk packaging.')">More Info</button>
-      </div>
-    </div>
+<p style="max-width:900px;margin:auto;text-align:center;margin-bottom:30px;">
+Nori Trading is a structured and compliance-driven chemical solutions provider specializing in industrial and household detergents and degreasers. We focus on scalable production, bulk distribution and long-term supply partnerships across South Africa.
+</p>
 
-    <div class="card" data-category="floor">
-      <img src="https://images.unsplash.com/photo-1604335399105-a0c1f7b8b2f6">
-      <div class="card-content">
-        <h3>Professional Floor Cleaner</h3>
-        <p>Streak-free surface cleaning.</p>
-        <button class="btn" onclick="openModal('Professional Floor Cleaner','Multi-surface floor cleaning solution suitable for tiles, sealed concrete and vinyl flooring. Leaves a streak-free finish with a long-lasting fresh fragrance. Ideal for offices, schools and retail spaces.')">More Info</button>
-      </div>
-    </div>
+<h3>Our Vision</h3>
+<p>To become a leading South African supplier of reliable, compliant and cost-effective chemical cleaning solutions.</p>
 
-    <div class="card" data-category="industrial">
-      <img src="https://images.unsplash.com/photo-1581091870627-3c9c0d3bdf1d">
-      <div class="card-content">
-        <h3>Engine Degreasing Solution</h3>
-        <p>Automotive and mechanical use.</p>
-        <button class="btn" onclick="openModal('Engine Degreasing Solution','Advanced degreasing formulation specifically developed for automotive engines and heavy machinery. Breaks down thick oil build-up and industrial contaminants while ensuring safe handling under compliance standards.')">More Info</button>
-      </div>
-    </div>
+<h3>Our Mission</h3>
+<p>To manufacture and distribute high-performance detergents and degreasers that meet safety standards while delivering value to households, businesses and industrial clients.</p>
 
-    <div class="card" data-category="detergent">
-      <img src="https://images.unsplash.com/photo-1616627562217-0b1a4e5f0d6a">
-      <div class="card-content">
-        <h3>Laundry Detergent</h3>
-        <p>Powerful stain removal formula.</p>
-        <button class="btn" onclick="openModal('Laundry Detergent','High-efficiency laundry detergent engineered for deep stain removal. Suitable for household and commercial laundry operations. Maintains fabric integrity while delivering superior cleaning performance.')">More Info</button>
-      </div>
-    </div>
+<h3>Operations & Compliance</h3>
+<p>Our products are manufactured under regulated chemical handling practices. Safety Data Sheets (MSDS) are available for all products to ensure full transparency and compliance with national standards.</p>
 
-  </div>
+<h3>Market Focus</h3>
+<p>We supply retail customers, cleaning contractors, automotive workshops, hospitality establishments, schools and industrial facilities.</p>
+
 </section>
 
 <section id="compliance" class="compliance">
-  <h2>Compliance & Safety</h2>
-  <p>All products are manufactured and supplied in accordance with South African chemical handling and safety standards.</p>
-  <p>MSDS documentation available upon request for all products.</p>
+<h2>Compliance & Safety</h2>
+<p>All products are aligned with South African chemical handling and safety standards.</p>
+<p>MSDS documentation available upon request.</p>
 </section>
 
 <footer id="contact">
-  <div class="container footer-grid">
-    <div>
-      <h3>Nori Trading</h3>
-      <p>Registered Industrial & Household Chemical Supplier</p>
-    </div>
-    <div>
-      <h3>Address</h3>
-      <p>123 Industrial Park Road<br>Johannesburg, South Africa</p>
-    </div>
-    <div>
-      <h3>Contact</h3>
-      <p>Email: info@noritrading.co.za</p>
-      <p>Phone: +27 68 000 0000</p>
-    </div>
-  </div>
-  <p style="text-align:center;margin-top:20px;">© 2026 Nori Trading. All rights reserved.</p>
+<div class="container footer-grid">
+<div>
+<h3>Nori Trading</h3>
+<p>Registered Industrial & Household Chemical Supplier</p>
+</div>
+<div>
+<h3>Address</h3>
+<p>123 Industrial Park Road<br>Johannesburg, South Africa</p>
+</div>
+<div>
+<h3>Contact</h3>
+<p>Email: info@noritrading.co.za</p>
+<p>Phone: +27 68 000 0000</p>
+</div>
+</div>
+<p style="text-align:center;margin-top:20px;">© 2026 Nori Trading. All rights reserved.</p>
 </footer>
 
 <div class="floating">
-  <a href="mailto:info@noritrading.co.za">✉</a>
-  <a href="tel:+27680000000">📞</a>
-  <a href="https://wa.me/27680000000" target="_blank">🟢</a>
+<div class="floating-options" id="floatingOptions">
+<a href="mailto:info@noritrading.co.za">✉</a>
+<a href="tel:+27680000000">📞</a>
+<a href="https://wa.me/27680000000" target="_blank">🟢</a>
+</div>
+<div class="floating-main" onclick="toggleFloating()">+</div>
 </div>
 
 <div class="modal" id="modal">
-  <div class="modal-content">
-    <span class="close" onclick="closeModal()">×</span>
-    <h2 id="modal-title"></h2>
-    <p id="modal-text"></p>
-  </div>
+<div class="modal-content">
+<span class="close" onclick="closeModal()">×</span>
+<h2 id="modal-title"></h2>
+<div id="modal-text"></div>
+</div>
 </div>
 
 <script>
 
+const products = [
+{
+name:"Heavy Duty Degreaser",
+category:"degreaser industrial",
+brief:"High-strength industrial grease remover.",
+details:`<b>Description:</b> Advanced alkaline degreaser for heavy oil and carbon removal.<br><br>
+<b>Applications:</b> Workshops, factories, industrial kitchens.<br><br>
+<b>Key Benefits:</b> Fast-acting, bulk supply ready, cost-effective.<br><br>
+<b>Packaging:</b> 5L, 25L, 200L drums.`
+},
+{
+name:"Engine Degreaser",
+category:"degreaser industrial",
+brief:"Automotive and mechanical degreasing solution.",
+details:`<b>Description:</b> Designed for engines and heavy machinery.<br><br>
+<b>Applications:</b> Auto workshops, fleet maintenance.<br><br>
+<b>Key Benefits:</b> Breaks down thick oil build-up safely.<br><br>
+<b>Packaging:</b> 5L and 25L.`
+},
+{
+name:"Dishwashing Liquid",
+category:"detergent",
+brief:"High-foam grease cutting dish liquid.",
+details:`<b>Description:</b> Concentrated dish detergent.<br><br>
+<b>Applications:</b> Household and commercial kitchens.<br><br>
+<b>Key Benefits:</b> Gentle on hands, strong grease removal.<br><br>
+<b>Packaging:</b> 750ml, 5L.`
+},
+{
+name:"Laundry Detergent",
+category:"detergent",
+brief:"Deep stain removal formula.",
+details:`<b>Description:</b> High-efficiency washing detergent.<br><br>
+<b>Applications:</b> Homes and laundromats.<br><br>
+<b>Key Benefits:</b> Effective on tough stains.<br><br>
+<b>Packaging:</b> 2kg, 5kg.`
+},
+{
+name:"Fabric Softener",
+category:"detergent",
+brief:"Enhances fabric softness and fragrance.",
+details:`<b>Description:</b> Liquid softener for laundry use.<br><br>
+<b>Applications:</b> Residential and commercial laundry.<br><br>
+<b>Key Benefits:</b> Long-lasting fragrance.<br><br>
+<b>Packaging:</b> 2L, 5L.`
+},
+{
+name:"Floor Cleaner",
+category:"floor",
+brief:"Streak-free tile and surface cleaner.",
+details:`<b>Description:</b> Multi-surface floor cleaning solution.<br><br>
+<b>Applications:</b> Offices, schools, retail spaces.<br><br>
+<b>Key Benefits:</b> Fresh scent, residue-free finish.<br><br>
+<b>Packaging:</b> 5L, 25L.`
+},
+{
+name:"Pine Gel",
+category:"floor",
+brief:"Thick disinfecting gel cleaner.",
+details:`<b>Description:</b> Pine-scented disinfectant gel.<br><br>
+<b>Applications:</b> Bathrooms and floors.<br><br>
+<b>Key Benefits:</b> Thick consistency, disinfecting properties.<br><br>
+<b>Packaging:</b> 5L, 25L.`
+},
+{
+name:"Hand Wash Liquid",
+category:"detergent",
+brief:"Gentle antibacterial hand cleanser.",
+details:`<b>Description:</b> Liquid hand soap for hygiene maintenance.<br><br>
+<b>Applications:</b> Homes and workplaces.<br><br>
+<b>Key Benefits:</b> Skin-friendly formula.<br><br>
+<b>Packaging:</b> 500ml, 5L.`
+},
+{
+name:"Industrial Surface Cleaner",
+category:"industrial",
+brief:"Heavy-duty warehouse cleaner.",
+details:`<b>Description:</b> Designed for large facility cleaning.<br><br>
+<b>Applications:</b> Warehouses and production floors.<br><br>
+<b>Key Benefits:</b> Effective on stubborn grime.<br><br>
+<b>Packaging:</b> 25L, 200L drums.`
+},
+{
+name:"Multi-Purpose Cleaner",
+category:"detergent",
+brief:"Versatile everyday cleaning solution.",
+details:`<b>Description:</b> General-purpose cleaner for multiple surfaces.<br><br>
+<b>Applications:</b> Homes and offices.<br><br>
+<b>Key Benefits:</b> Safe and economical.<br><br>
+<b>Packaging:</b> 750ml, 5L.`
+}
+];
+
+const container = document.getElementById("productContainer");
+
+products.forEach(p=>{
+container.innerHTML += `
+<div class="card" data-category="${p.category}">
+<img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
+<div class="card-content">
+<h3>${p.name}</h3>
+<p>${p.brief}</p>
+<button class="btn" onclick="openModal('${p.name}', \`${p.details}\`)">More Info</button>
+</div>
+</div>`;
+});
+
 function filterProducts(category){
-  const cards = document.querySelectorAll('.card');
-  cards.forEach(card=>{
-    if(category === 'all'){
-      card.style.display = 'block';
-    }else{
-      if(card.dataset.category.includes(category)){
-        card.style.display = 'block';
-      }else{
-        card.style.display = 'none';
-      }
-    }
-  });
+const cards=document.querySelectorAll('.card');
+cards.forEach(card=>{
+if(category==='all'){card.style.display='block';}
+else{
+if(card.dataset.category.includes(category)){card.style.display='block';}
+else{card.style.display='none';}
+}
+});
 }
 
 function openModal(title,text){
-  document.getElementById('modal-title').innerText = title;
-  document.getElementById('modal-text').innerText = text;
-  document.getElementById('modal').style.display = 'flex';
+document.getElementById('modal-title').innerText=title;
+document.getElementById('modal-text').innerHTML=text;
+document.getElementById('modal').style.display='flex';
 }
 
 function closeModal(){
-  document.getElementById('modal').style.display = 'none';
+document.getElementById('modal').style.display='none';
+}
+
+function toggleFloating(){
+const options=document.getElementById('floatingOptions');
+options.style.display = options.style.display === 'flex' ? 'none' : 'flex';
 }
 
 </script>
