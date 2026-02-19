@@ -19,7 +19,7 @@ font-family:'Segoe UI', Arial, sans-serif;
 body{
 background:#f4f7fb;
 color:#222;
-line-height:1.6;
+line-height:1.7;
 }
 
 .container{
@@ -29,11 +29,34 @@ margin:auto;
 }
 
 section{
-padding:80px 0;
+padding:100px 0;
+position:relative;
+}
+
+section:nth-child(even){
+background:#ffffff;
+}
+
+section:nth-child(odd){
+background:#f4f7fb;
+}
+
+.section-divider{
+width:80px;
+height:4px;
+background:#00c896;
+margin:20px auto 40px auto;
+border-radius:10px;
 }
 
 h1,h2,h3{
 margin-bottom:15px;
+}
+
+h2{
+text-align:center;
+font-size:28px;
+color:#003366;
 }
 
 /* ================= HEADER ================= */
@@ -84,7 +107,7 @@ color:#00b894;
 background:linear-gradient(135deg,#003366,#0077b6);
 color:white;
 text-align:center;
-padding:120px 20px;
+padding:140px 20px;
 }
 
 .hero h1{
@@ -93,12 +116,12 @@ font-size:38px;
 
 .hero p{
 max-width:750px;
-margin:20px auto 30px;
+margin:25px auto 35px;
 }
 
 .btn{
 display:inline-block;
-padding:10px 20px;
+padding:12px 25px;
 background:#00c896;
 color:white;
 border-radius:30px;
@@ -113,26 +136,24 @@ margin:5px;
 background:#009e74;
 }
 
-/* ================= FILTERS ================= */
+/* ================= PRODUCTS ================= */
 
 .filters{
 text-align:center;
-margin-bottom:40px;
+margin-bottom:50px;
 }
-
-/* ================= PRODUCTS ================= */
 
 .products-grid{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:25px;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
 }
 
 .card{
 background:white;
-border-radius:12px;
+border-radius:14px;
 overflow:hidden;
-box-shadow:0 8px 25px rgba(0,0,0,0.05);
+box-shadow:0 10px 30px rgba(0,0,0,0.06);
 transition:0.3s;
 }
 
@@ -147,17 +168,69 @@ object-fit:cover;
 }
 
 .card-content{
-padding:20px;
+padding:22px;
 }
 
 .card-content h3{
 color:#003366;
-margin-bottom:8px;
+margin-bottom:10px;
 }
 
 .card-content p{
 font-size:14px;
-margin-bottom:12px;
+margin-bottom:15px;
+}
+
+/* ================= COMPANY INFO ================= */
+
+.company-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:40px;
+margin-top:40px;
+}
+
+.company-box{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 8px 25px rgba(0,0,0,0.05);
+}
+
+/* ================= COMPLIANCE ================= */
+
+.compliance-box{
+background:#003366;
+color:white;
+padding:60px;
+border-radius:16px;
+max-width:1000px;
+margin:40px auto 0 auto;
+box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+.compliance-box h3{
+margin-top:25px;
+color:#00c896;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+background:#001f3f;
+color:white;
+padding:70px 20px;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+}
+
+footer h3{
+color:#00c896;
+margin-bottom:15px;
 }
 
 /* ================= MODAL ================= */
@@ -180,8 +253,8 @@ z-index:2000;
 background:white;
 max-width:700px;
 width:100%;
-padding:30px;
-border-radius:12px;
+padding:35px;
+border-radius:16px;
 position:relative;
 max-height:90vh;
 overflow-y:auto;
@@ -193,29 +266,6 @@ top:15px;
 right:20px;
 font-size:24px;
 cursor:pointer;
-}
-
-/* ================= COMPLIANCE ================= */
-
-.compliance{
-background:#003366;
-color:white;
-text-align:center;
-padding:80px 20px;
-}
-
-/* ================= FOOTER ================= */
-
-footer{
-background:#001f3f;
-color:white;
-padding:60px 20px;
-}
-
-.footer-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:30px;
 }
 
 /* ================= FLOATING ================= */
@@ -259,6 +309,7 @@ text-decoration:none;
 
 @media(max-width:768px){
 .hero h1{font-size:26px;}
+section{padding:70px 0;}
 }
 
 </style>
@@ -271,7 +322,7 @@ text-decoration:none;
 <div class="logo">Nori Trading</div>
 <ul>
 <li><a href="#products">Products</a></li>
-<li><a href="#about">About</a></li>
+<li><a href="#about">Company</a></li>
 <li><a href="#compliance">Compliance</a></li>
 <li><a href="#contact">Contact</a></li>
 </ul>
@@ -280,14 +331,14 @@ text-decoration:none;
 </header>
 
 <section class="hero">
-<h1>Industrial & Household Cleaning Solutions</h1>
+<h1>Industrial & Household Chemical Solutions</h1>
 <p>Structured, compliant and scalable manufacturing of high-performance detergents and degreasers across South Africa.</p>
 <a href="#products" class="btn">Explore Products</a>
 </section>
 
 <section id="products" class="container">
-
-<h2 style="text-align:center;">Our Product Range</h2>
+<h2>Our Product Portfolio</h2>
+<div class="section-divider"></div>
 
 <div class="filters">
 <button class="btn" onclick="filterProducts('all')">All</button>
@@ -298,34 +349,53 @@ text-decoration:none;
 </div>
 
 <div class="products-grid" id="productContainer"></div>
-
 </section>
 
 <section id="about" class="container">
-<h2 style="text-align:center;">About Nori Trading</h2>
+<h2>Company Overview</h2>
+<div class="section-divider"></div>
 
-<p style="max-width:900px;margin:auto;text-align:center;margin-bottom:30px;">
-Nori Trading is a structured and compliance-driven chemical solutions provider specializing in industrial and household detergents and degreasers. We focus on scalable production, bulk distribution and long-term supply partnerships across South Africa.
-</p>
+<div class="company-grid">
 
+<div class="company-box">
 <h3>Our Vision</h3>
-<p>To become a leading South African supplier of reliable, compliant and cost-effective chemical cleaning solutions.</p>
+<p>To become a trusted South African leader in compliant, cost-effective and scalable chemical cleaning solutions.</p>
+</div>
 
+<div class="company-box">
 <h3>Our Mission</h3>
-<p>To manufacture and distribute high-performance detergents and degreasers that meet safety standards while delivering value to households, businesses and industrial clients.</p>
+<p>To manufacture and distribute high-performance detergents and degreasers that meet safety standards while delivering consistent value.</p>
+</div>
 
-<h3>Operations & Compliance</h3>
-<p>Our products are manufactured under regulated chemical handling practices. Safety Data Sheets (MSDS) are available for all products to ensure full transparency and compliance with national standards.</p>
+<div class="company-box">
+<h3>Operations</h3>
+<p>We operate with structured production processes, bulk packaging capabilities and scalable supply models for retail and industrial clients.</p>
+</div>
 
+<div class="company-box">
 <h3>Market Focus</h3>
-<p>We supply retail customers, cleaning contractors, automotive workshops, hospitality establishments, schools and industrial facilities.</p>
+<p>Retail stores, cleaning contractors, automotive workshops, hospitality groups, schools and industrial facilities.</p>
+</div>
 
+</div>
 </section>
 
-<section id="compliance" class="compliance">
-<h2>Compliance & Safety</h2>
-<p>All products are aligned with South African chemical handling and safety standards.</p>
-<p>MSDS documentation available upon request.</p>
+<section id="compliance">
+<h2>Compliance & Safety Standards</h2>
+<div class="section-divider"></div>
+
+<div class="compliance-box">
+<p>All Nori Trading products are manufactured in accordance with South African chemical handling regulations and industry safety protocols.</p>
+
+<h3>Safety Documentation</h3>
+<p>Material Safety Data Sheets (MSDS) are available for every product to ensure transparency and responsible usage.</p>
+
+<h3>Quality Assurance</h3>
+<p>Each batch is quality-tested to maintain performance consistency and product reliability.</p>
+
+<h3>Environmental Responsibility</h3>
+<p>We continuously improve formulations and processes to reduce environmental impact while maintaining cleaning efficiency.</p>
+</div>
 </section>
 
 <footer id="contact">
@@ -344,7 +414,7 @@ Nori Trading is a structured and compliance-driven chemical solutions provider s
 <p>Phone: +27 68 000 0000</p>
 </div>
 </div>
-<p style="text-align:center;margin-top:20px;">© 2026 Nori Trading. All rights reserved.</p>
+<p style="text-align:center;margin-top:40px;">© 2026 Nori Trading. All rights reserved.</p>
 </footer>
 
 <div class="floating">
@@ -366,109 +436,29 @@ Nori Trading is a structured and compliance-driven chemical solutions provider s
 
 <script>
 
-const products = [
-{
-name:"Heavy Duty Degreaser",
-category:"degreaser industrial",
-brief:"High-strength industrial grease remover.",
-details:`<b>Description:</b> Advanced alkaline degreaser for heavy oil and carbon removal.<br><br>
-<b>Applications:</b> Workshops, factories, industrial kitchens.<br><br>
-<b>Key Benefits:</b> Fast-acting, bulk supply ready, cost-effective.<br><br>
-<b>Packaging:</b> 5L, 25L, 200L drums.`
-},
-{
-name:"Engine Degreaser",
-category:"degreaser industrial",
-brief:"Automotive and mechanical degreasing solution.",
-details:`<b>Description:</b> Designed for engines and heavy machinery.<br><br>
-<b>Applications:</b> Auto workshops, fleet maintenance.<br><br>
-<b>Key Benefits:</b> Breaks down thick oil build-up safely.<br><br>
-<b>Packaging:</b> 5L and 25L.`
-},
-{
-name:"Dishwashing Liquid",
-category:"detergent",
-brief:"High-foam grease cutting dish liquid.",
-details:`<b>Description:</b> Concentrated dish detergent.<br><br>
-<b>Applications:</b> Household and commercial kitchens.<br><br>
-<b>Key Benefits:</b> Gentle on hands, strong grease removal.<br><br>
-<b>Packaging:</b> 750ml, 5L.`
-},
-{
-name:"Laundry Detergent",
-category:"detergent",
-brief:"Deep stain removal formula.",
-details:`<b>Description:</b> High-efficiency washing detergent.<br><br>
-<b>Applications:</b> Homes and laundromats.<br><br>
-<b>Key Benefits:</b> Effective on tough stains.<br><br>
-<b>Packaging:</b> 2kg, 5kg.`
-},
-{
-name:"Fabric Softener",
-category:"detergent",
-brief:"Enhances fabric softness and fragrance.",
-details:`<b>Description:</b> Liquid softener for laundry use.<br><br>
-<b>Applications:</b> Residential and commercial laundry.<br><br>
-<b>Key Benefits:</b> Long-lasting fragrance.<br><br>
-<b>Packaging:</b> 2L, 5L.`
-},
-{
-name:"Floor Cleaner",
-category:"floor",
-brief:"Streak-free tile and surface cleaner.",
-details:`<b>Description:</b> Multi-surface floor cleaning solution.<br><br>
-<b>Applications:</b> Offices, schools, retail spaces.<br><br>
-<b>Key Benefits:</b> Fresh scent, residue-free finish.<br><br>
-<b>Packaging:</b> 5L, 25L.`
-},
-{
-name:"Pine Gel",
-category:"floor",
-brief:"Thick disinfecting gel cleaner.",
-details:`<b>Description:</b> Pine-scented disinfectant gel.<br><br>
-<b>Applications:</b> Bathrooms and floors.<br><br>
-<b>Key Benefits:</b> Thick consistency, disinfecting properties.<br><br>
-<b>Packaging:</b> 5L, 25L.`
-},
-{
-name:"Hand Wash Liquid",
-category:"detergent",
-brief:"Gentle antibacterial hand cleanser.",
-details:`<b>Description:</b> Liquid hand soap for hygiene maintenance.<br><br>
-<b>Applications:</b> Homes and workplaces.<br><br>
-<b>Key Benefits:</b> Skin-friendly formula.<br><br>
-<b>Packaging:</b> 500ml, 5L.`
-},
-{
-name:"Industrial Surface Cleaner",
-category:"industrial",
-brief:"Heavy-duty warehouse cleaner.",
-details:`<b>Description:</b> Designed for large facility cleaning.<br><br>
-<b>Applications:</b> Warehouses and production floors.<br><br>
-<b>Key Benefits:</b> Effective on stubborn grime.<br><br>
-<b>Packaging:</b> 25L, 200L drums.`
-},
-{
-name:"Multi-Purpose Cleaner",
-category:"detergent",
-brief:"Versatile everyday cleaning solution.",
-details:`<b>Description:</b> General-purpose cleaner for multiple surfaces.<br><br>
-<b>Applications:</b> Homes and offices.<br><br>
-<b>Key Benefits:</b> Safe and economical.<br><br>
-<b>Packaging:</b> 750ml, 5L.`
-}
+/* PRODUCTS DATA (10) */
+const products=[
+{name:"Heavy Duty Degreaser",category:"degreaser industrial",brief:"High-strength industrial grease remover.",details:"<b>Description:</b> Advanced alkaline degreaser for heavy oil removal.<br><br><b>Applications:</b> Factories, workshops.<br><br><b>Benefits:</b> Fast-acting, bulk-ready.<br><br><b>Packaging:</b> 5L, 25L, 200L."},
+{name:"Engine Degreaser",category:"degreaser industrial",brief:"Automotive degreasing solution.",details:"Designed for engines and heavy machinery."},
+{name:"Dishwashing Liquid",category:"detergent",brief:"High-foam grease cutting formula.",details:"Effective grease removal and gentle on hands."},
+{name:"Laundry Detergent",category:"detergent",brief:"Deep stain removal formula.",details:"High-efficiency laundry performance."},
+{name:"Fabric Softener",category:"detergent",brief:"Softens and refreshes fabrics.",details:"Enhances fragrance retention."},
+{name:"Floor Cleaner",category:"floor",brief:"Streak-free tile cleaner.",details:"Leaves residue-free finish."},
+{name:"Pine Gel",category:"floor",brief:"Thick disinfecting cleaner.",details:"Pine-scented disinfectant gel."},
+{name:"Hand Wash Liquid",category:"detergent",brief:"Gentle antibacterial cleanser.",details:"Skin-friendly hygiene solution."},
+{name:"Industrial Surface Cleaner",category:"industrial",brief:"Heavy-duty warehouse cleaner.",details:"Removes stubborn grime."},
+{name:"Multi-Purpose Cleaner",category:"detergent",brief:"Versatile everyday cleaner.",details:"Safe and economical cleaning solution."}
 ];
 
-const container = document.getElementById("productContainer");
-
+const container=document.getElementById("productContainer");
 products.forEach(p=>{
-container.innerHTML += `
+container.innerHTML+=`
 <div class="card" data-category="${p.category}">
 <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
 <div class="card-content">
 <h3>${p.name}</h3>
 <p>${p.brief}</p>
-<button class="btn" onclick="openModal('${p.name}', \`${p.details}\`)">More Info</button>
+<button class="btn" onclick="openModal('${p.name}',\`${p.details}\`)">More Info</button>
 </div>
 </div>`;
 });
@@ -496,7 +486,7 @@ document.getElementById('modal').style.display='none';
 
 function toggleFloating(){
 const options=document.getElementById('floatingOptions');
-options.style.display = options.style.display === 'flex' ? 'none' : 'flex';
+options.style.display=options.style.display==='flex'?'none':'flex';
 }
 
 </script>
